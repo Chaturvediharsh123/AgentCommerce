@@ -1,0 +1,6 @@
+# Node.js Project Prerequisites
+node>=18.0.0
+npm>=9.0.0
+
+# If using a Python environment to interact with the API (Optional):
+# requests>=2.28.0

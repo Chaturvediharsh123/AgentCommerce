@@ -1,0 +1,25 @@
+{
+  "name": "sivanmid",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
+    "@slicekit/erc8128": "github:slice-so/erc8128",
+    "@x402/core": "^2.7.0",
+    "@x402/evm": "^2.7.0",
+    "@x402/express": "^2.7.0",
+    "@x402/fetch": "^2.7.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "hardhat": "^3.2.0",
+    "viem": "^2.47.6"
+  }
+}
